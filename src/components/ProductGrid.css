@@ -1,0 +1,12 @@
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 26px;
+}
+.product-grid__empty {
+  text-align: center;
+  padding: 60px 0;
+  color: #6b5a52;
+}
+@media (max-width: 860px) { .product-grid { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 18px; } }
+@media (max-width: 520px) { .product-grid { grid-template-columns: 1fr; } }

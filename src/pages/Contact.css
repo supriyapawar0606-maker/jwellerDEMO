@@ -1,0 +1,22 @@
+.contact-cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
+.contact-card {
+  background: var(--warm-white);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+.contact-card strong { display: block; color: var(--burgundy); margin-bottom: 8px; font-size: 0.92rem; }
+.contact-card p { font-size: 0.82rem; color: #5c4b44; white-space: pre-line; }
+
+.contact-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 50px; }
+.contact-grid__form h3, .contact-grid__visit h3 { margin-bottom: 20px; font-size: 1.3rem; }
+.contact-grid__map { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-soft); margin-bottom: 20px; aspect-ratio: 16/10; }
+.contact-grid__map img { width: 100%; height: 100%; object-fit: cover; }
+.contact-grid__why { display: flex; flex-direction: column; gap: 10px; margin-bottom: 26px; }
+.contact-grid__why li { font-size: 0.9rem; color: #5c4b44; padding-left: 22px; position: relative; }
+.contact-grid__why li::before { content: "✓"; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+
+@media (max-width: 1080px) { .contact-cards { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .contact-cards { grid-template-columns: 1fr 1fr; } }

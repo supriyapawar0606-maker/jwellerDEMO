@@ -1,0 +1,35 @@
+.promo-ticker {
+  background: linear-gradient(90deg, var(--burgundy), var(--dark-brown), var(--burgundy));
+  overflow: hidden;
+  white-space: nowrap;
+  border-bottom: 1px solid rgba(216,180,90,0.25);
+}
+.promo-ticker__track {
+  display: inline-flex;
+  animation: tickerScroll 26s linear infinite;
+  padding: 6px 0;
+}
+.promo-ticker__item {
+  display: inline-block;
+  color: var(--champagne);
+  font-size: 0.76rem;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+  padding: 0 28px;
+  position: relative;
+}
+.promo-ticker__item::after {
+  content: "•";
+  position: absolute;
+  right: -2px;
+  color: var(--gold);
+}
+
+@keyframes tickerScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .promo-ticker__track { animation: none; }
+}

@@ -1,0 +1,12 @@
+.trust-section { background: var(--cream); padding: 34px 0; border-top: 1px solid rgba(59,23,31,0.08); border-bottom: 1px solid rgba(59,23,31,0.08); }
+.trust-section__grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+.trust-item { display: flex; align-items: center; gap: 10px; }
+.trust-item__icon { color: var(--gold); font-size: 1.3rem; flex-shrink: 0; }
+.trust-item strong { display: block; font-size: 0.86rem; color: var(--burgundy); }
+.trust-item p { font-size: 0.75rem; color: #6b5a52; margin-top: 2px; }
+@media (max-width: 960px) { .trust-section__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .trust-section__grid { grid-template-columns: 1fr; } }

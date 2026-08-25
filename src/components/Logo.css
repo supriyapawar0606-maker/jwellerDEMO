@@ -1,0 +1,17 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo__mark {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 1px rgba(201,162,39,0.4);
+}
+.logo__text { display: flex; flex-direction: column; line-height: 1.15; }
+.logo__mr { font-size: 1.15rem; font-weight: 700; color: var(--gold); }
+.logo__en { font-size: 0.66rem; letter-spacing: 0.14em; color: var(--cream); }
+.logo--dark .logo__en { color: var(--burgundy); }

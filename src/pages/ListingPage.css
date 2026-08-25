@@ -1,0 +1,27 @@
+.listing-page__layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+.listing-page__toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.listing-page__toolbar select {
+  border: 1px solid rgba(59,23,31,0.18);
+  border-radius: 999px;
+  padding: 10px 16px;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  background: var(--warm-white);
+}
+.listing-page__count { font-size: 0.85rem; color: #6b5a52; margin-bottom: 18px; }
+
+@media (max-width: 900px) {
+  .listing-page__layout { grid-template-columns: 1fr; }
+}

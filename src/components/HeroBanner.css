@@ -1,0 +1,21 @@
+.hero-banner {
+  background: var(--burgundy);
+  background-size: cover;
+  background-position: center;
+  color: var(--warm-white);
+  padding: 70px 0;
+}
+.hero-banner h1 {
+  color: var(--warm-white);
+  font-size: clamp(2rem, 4vw, 2.9rem);
+}
+.hero-banner__mr {
+  font-size: 1.3rem;
+  color: var(--champagne);
+  margin-top: 8px;
+}
+.hero-banner__sub {
+  margin-top: 12px;
+  max-width: 560px;
+  color: #e9dccb;
+}

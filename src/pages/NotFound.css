@@ -1,0 +1,17 @@
+.not-found {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  background: var(--burgundy);
+}
+.not-found__inner { text-align: center; }
+.not-found__mark {
+  width: 74px; height: 74px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 2px var(--gold);
+  margin-bottom: 20px;
+}
+.not-found__inner h1 { color: var(--warm-white); font-size: 4rem; }
+.not-found__inner p { color: #e9dccb; margin-top: 10px; }
+.not-found__actions { display: flex; justify-content: center; gap: 16px; margin-top: 28px; }

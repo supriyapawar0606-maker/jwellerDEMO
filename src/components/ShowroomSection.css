@@ -1,0 +1,11 @@
+.showroom-section__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+.showroom-section__image img { border-radius: var(--radius); box-shadow: var(--shadow-soft); width: 100%; aspect-ratio: 4/3.1; object-fit: cover; }
+.showroom-section__info p { color: #5c4b44; margin-top: 6px; }
+.showroom-section__addr { font-weight: 600; color: var(--burgundy) !important; }
+.showroom-section__actions { display: flex; gap: 14px; margin-top: 22px; }
+@media (max-width: 860px) { .showroom-section__grid { grid-template-columns: 1fr; } }

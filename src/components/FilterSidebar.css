@@ -1,0 +1,18 @@
+.filter-sidebar {
+  background: var(--warm-white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  padding: 20px;
+  height: fit-content;
+}
+.filter-sidebar__head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.filter-sidebar__reset { background: none; border: none; color: var(--gold); font-size: 0.78rem; font-weight: 600; }
+.filter-sidebar__group { margin-bottom: 22px; }
+.filter-sidebar__group h5 { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--burgundy); margin-bottom: 10px; }
+.filter-sidebar__option {
+  display: flex; align-items: center; gap: 9px;
+  font-size: 0.86rem; color: #4a3d38;
+  padding: 6px 0;
+  cursor: pointer;
+}
+.filter-sidebar__option input { accent-color: var(--gold); }

@@ -1,0 +1,80 @@
+.rates-bar {
+  background: var(--warm-white);
+  border-bottom: 1px solid rgba(201,162,39,0.25);
+}
+.rates-bar__inner {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  padding: 12px 24px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.rates-bar__inner::-webkit-scrollbar { display: none; }
+
+.rates-bar__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 22px;
+  flex-shrink: 0;
+  border-right: 1px solid rgba(59,23,31,0.1);
+}
+.rates-bar__item:first-child { padding-left: 0; }
+
+.rates-bar__label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--dark-brown);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.rates-bar__label em { color: var(--gold); font-style: normal; }
+.rates-bar__price {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--burgundy);
+  white-space: nowrap;
+  margin-top: 1px;
+}
+
+.rates-bar__updated {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  margin-left: 22px;
+  padding: 8px 20px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--burgundy), var(--dark-brown));
+  flex-shrink: 0;
+  min-width: 190px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.rates-bar__updated:hover { transform: translateY(-2px); box-shadow: var(--shadow-gold); }
+.rates-bar__updated-label { display: flex; align-items: center; gap: 6px; font-size: 0.68rem; color: #e9dccb; text-transform: uppercase; letter-spacing: 0.05em; }
+.rates-bar__dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+.rates-bar__dot--live { background: #3ddc70; box-shadow: 0 0 0 0 rgba(61,220,112,0.6); animation: ratesDotPulse 1.8s ease-out infinite; }
+.rates-bar__dot--loading { background: #d8b45a; }
+.rates-bar__dot--fallback { background: #cc8a3c; }
+@keyframes ratesDotPulse {
+  0% { box-shadow: 0 0 0 0 rgba(61,220,112,0.55); }
+  70% { box-shadow: 0 0 0 6px rgba(61,220,112,0); }
+  100% { box-shadow: 0 0 0 0 rgba(61,220,112,0); }
+}
+.rates-bar__updated-date { font-size: 0.82rem; color: var(--warm-white); font-weight: 700; }
+.rates-bar__cta { font-size: 0.76rem; color: var(--gold); font-weight: 700; margin-top: 2px; }
+
+@media (max-width: 900px) {
+  .rates-bar__item { padding: 4px 16px; }
+  .rates-bar__updated { margin-left: 12px; min-width: 170px; }
+}
+@media (max-width: 640px) {
+  .rates-bar__price { font-size: 1rem; }
+  .rates-bar__item { padding: 4px 12px; gap: 8px; }
+  .rates-bar__updated { padding: 8px 14px; min-width: 160px; }
+}

@@ -1,0 +1,24 @@
+.topbar {
+  background: var(--dark-brown);
+  color: var(--cream);
+  font-size: 0.78rem;
+}
+.topbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 7px 24px;
+  flex-wrap: wrap;
+}
+.topbar__center { display: flex; align-items: center; gap: 14px; }
+.topbar__gst { color: var(--gold); font-weight: 600; letter-spacing: 0.04em; white-space: nowrap; }
+.topbar__right { display: flex; gap: 16px; }
+.topbar__right a:hover, .topbar__left span:hover { color: var(--gold); }
+@media (max-width: 768px) {
+  .topbar__left { display: none; }
+  .topbar__inner { justify-content: center; }
+}
+@media (max-width: 480px) {
+  .topbar__right a:nth-child(3), .topbar__right a:nth-child(4) { display: none; }
+}

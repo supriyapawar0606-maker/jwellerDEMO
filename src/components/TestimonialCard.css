@@ -1,0 +1,12 @@
+.testimonial-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(216,180,90,0.3);
+  border-radius: var(--radius);
+  padding: 26px;
+  position: relative;
+}
+.testimonial-card__quote { font-family: var(--font-display); font-size: 2.6rem; color: var(--gold); line-height: 0; position: relative; top: 14px; }
+.testimonial-card p { font-size: 0.95rem; color: #e9dccb; margin-top: 6px; }
+.testimonial-card__foot { display: flex; justify-content: space-between; align-items: center; margin-top: 18px; }
+.testimonial-card__foot strong { color: var(--warm-white); }
+.testimonial-card__foot span { color: var(--gold); letter-spacing: 2px; font-size: 0.85rem; }
