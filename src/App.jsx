@@ -15,16 +15,20 @@ import NotFound from "./pages/NotFound";
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/JwellerDemo">
       <ScrollToTop />
       <Navbar />
+
       <main>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/top-selling" element={<TopSelling />} />
           <Route path="/available-stock" element={<AvailableStock />} />
           <Route path="/collections" element={<Collections />} />
-          <Route path="/collections/:category" element={<CollectionDetail />} />
+          <Route
+            path="/collections/:category"
+            element={<CollectionDetail />}
+          />
           <Route path="/product/:id" element={<ProductDetails />} />
           <Route path="/todays-rates" element={<TodaysRates />} />
           <Route path="/achievements" element={<Achievements />} />
@@ -32,6 +36,7 @@ export default function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
+
       <Footer />
     </BrowserRouter>
   );
